@@ -43,6 +43,20 @@
       "dependencies": [],
       "category": "core",
       "iconUrl": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/assets/pulseaudio.png"
+    },
+    {
+      "id": "chinese-fonts",
+      "name": "中文字体包",
+      "version": "1.0",
+      "description": "微软雅黑 / 宋体 / 黑体 / 仿宋 / 楷体，Wine 容器显示中文",
+      "file": "chinese-fonts.tzst",
+      "release": "v3",
+      "size": 48044157,
+      "sha256": "eaa6382541c310ed81d86157435125a30cdc638406999c406ff40bfa8372b3b9",
+      "minAppVersion": "1.5.6",
+      "dependencies": [],
+      "category": "component",
+      "iconUrl": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/assets/wine.png"
     }
   ]
 }

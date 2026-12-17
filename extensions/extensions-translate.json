@@ -1,16 +1,16 @@
 {
-  "version": "1.0",
-  "updated": "2025-01-15",
+  "version": "1.1",
+  "updated": "2026-12-17",
   "extensions": [
     {
       "id": "immersive-translate",
       "name": "沉浸式翻译",
-      "version": "1.5",
+      "version": "1.36.5",
       "description": "双语对照网页翻译，支持多种翻译服务",
-      "icon": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/translate.png",
-      "file": "",
-      "size": 2097152,
-      "sha256": "",
+      "icon": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/extensions/immersive-translate.png",
+      "file": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/extensions/packages/immersive-translate.zip",
+      "size": 17274618,
+      "sha256": "11c8fb9ba3bdd65053153b2ab338510b578b6b5ad7fef2174c1a6ee55b6192c1",
       "permissions": [
         "activeTab",
         "storage"
@@ -21,7 +21,9 @@
       "developer": "immersive-translate",
       "website": "https://immersivetranslate.com",
       "chromeWebStoreId": "apmmpaebfobifahkmdmahpcfegcjdjld",
-      "downloadSource": "chromeWebStore"
+      "downloadSource": "winbridgeStore",
+      "nameEn": "Immersive Translate",
+      "descriptionEn": "Bilingual web page translation with multiple translation engines"
     },
     {
       "id": "google-translate",
@@ -42,7 +44,9 @@
       "developer": "Google",
       "website": "https://translate.google.com",
       "chromeWebStoreId": "aapbdbdomjkkjkaonfhkkikfgjllcleb",
-      "downloadSource": "chromeWebStore"
+      "downloadSource": "chromeWebStore",
+      "nameEn": "Google Translate",
+      "descriptionEn": "Translate full web pages"
     }
   ]
 }

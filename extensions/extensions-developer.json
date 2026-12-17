@@ -1,16 +1,16 @@
 {
-  "version": "1.0",
-  "updated": "2025-01-15",
+  "version": "1.1",
+  "updated": "2026-12-17",
   "extensions": [
     {
       "id": "vue-devtools",
       "name": "Vue.js devtools",
-      "version": "6.5",
+      "version": "6.6.3",
       "description": "Vue.js 开发者调试工具",
-      "icon": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/vue.png",
-      "file": "",
-      "size": 5242880,
-      "sha256": "",
+      "icon": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/extensions/vue-devtools.png",
+      "file": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/extensions/packages/vue-devtools.zip",
+      "size": 2191886,
+      "sha256": "a5cbe7198be324bf51d509e3695bd411b52eb36e5ed4fe9576d4e07defae6336",
       "permissions": [
         "tabs",
         "storage"
@@ -21,17 +21,19 @@
       "developer": "Vue.js",
       "website": "https://devtools.vuejs.org",
       "chromeWebStoreId": "ljjemllljcmogpfapbkkighbhhppjdbg",
-      "downloadSource": "chromeWebStore"
+      "downloadSource": "winbridgeStore",
+      "nameEn": "Vue.js devtools",
+      "descriptionEn": "Developer debugging tools for Vue.js"
     },
     {
       "id": "react-devtools",
       "name": "React Developer Tools",
-      "version": "4.28",
+      "version": "8.0.0",
       "description": "React 组件调试工具",
-      "icon": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/react.png",
-      "file": "",
-      "size": 4194304,
-      "sha256": "",
+      "icon": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/extensions/react-devtools.png",
+      "file": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/extensions/packages/react-devtools.zip",
+      "size": 674781,
+      "sha256": "fe811366e420597dc8a2bfaa51d78e786e53f61e4009a612d328553d9c2e4ee9",
       "permissions": [
         "tabs",
         "storage"
@@ -42,17 +44,19 @@
       "developer": "Meta",
       "website": "https://react.dev",
       "chromeWebStoreId": "fmkadmapgofadopljbjfkapdkoienihi",
-      "downloadSource": "chromeWebStore"
+      "downloadSource": "winbridgeStore",
+      "nameEn": "React Developer Tools",
+      "descriptionEn": "Debug React component trees and state"
     },
     {
       "id": "json-formatter",
       "name": "JSON Formatter",
-      "version": "0.8",
+      "version": "3.8.19.713",
       "description": "JSON 数据格式化和高亮显示",
-      "icon": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/json.png",
-      "file": "",
-      "size": 524288,
-      "sha256": "",
+      "icon": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/extensions/json-formatter.png",
+      "file": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/extensions/packages/json-formatter.zip",
+      "size": 19978,
+      "sha256": "670752f1a1e30db0f540e78441b588ea375e6cc9509eb132505627e553fd8c6d",
       "permissions": [
         "activeTab"
       ],
@@ -62,7 +66,9 @@
       "developer": "various",
       "website": "",
       "chromeWebStoreId": "bcndpokhleagfkmljdjogpamibpfnfpg",
-      "downloadSource": "chromeWebStore"
+      "downloadSource": "winbridgeStore",
+      "nameEn": "JSON Formatter",
+      "descriptionEn": "Formats and highlights JSON data"
     }
   ]
 }

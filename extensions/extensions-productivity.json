@@ -1,13 +1,13 @@
 {
-  "version": "1.0",
-  "updated": "2025-01-15",
+  "version": "1.1",
+  "updated": "2026-12-17",
   "extensions": [
     {
       "id": "notion-web-clipper",
       "name": "Notion Web Clipper",
       "version": "1.2",
       "description": "将网页内容保存到 Notion",
-      "icon": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/notion.png",
+      "icon": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/extensions/notion-web-clipper.png",
       "file": "",
       "size": 1048576,
       "sha256": "",
@@ -21,17 +21,19 @@
       "developer": "Notion",
       "website": "https://www.notion.so",
       "chromeWebStoreId": "kfnllbmicmbgpnlgjepgfgfajmbpajab",
-      "downloadSource": "chromeWebStore"
+      "downloadSource": "chromeWebStore",
+      "nameEn": "Notion Web Clipper",
+      "descriptionEn": "Save web content to Notion"
     },
     {
       "id": "todoist",
       "name": "Todoist",
-      "version": "10.0",
+      "version": "12.21.11",
       "description": "任务管理工具",
       "icon": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/extensions/todoist.png",
-      "file": "",
-      "size": 2097152,
-      "sha256": "",
+      "file": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/extensions/packages/todoist.zip",
+      "size": 672538,
+      "sha256": "a120957ab8efe434cb4bc0856c3db2a0ad2426c592cf3604305be67ea8e4295d",
       "permissions": [
         "activeTab",
         "storage"
@@ -42,7 +44,9 @@
       "developer": "Doist",
       "website": "https://todoist.com",
       "chromeWebStoreId": "jlmdjmkagbobdmgdfhfcaogpmklnfamf",
-      "downloadSource": "chromeWebStore"
+      "downloadSource": "winbridgeStore",
+      "nameEn": "Todoist",
+      "descriptionEn": "Task management and to-do lists"
     }
   ]
 }

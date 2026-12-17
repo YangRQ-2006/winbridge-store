@@ -15,7 +15,8 @@ WinBridge 应用商店的资产仓库：提供 Wine 运行时资源整合包、�
 | **v3** | **运行时整合包（推荐）**：`winbridge-assets-full.zip`（334 MB，36 个资产 + `SHA256SUMS.txt`）、`chinese-fonts.tzst`、`box64-0.4.0.tzst` | 当前主发布，持续更新 | [Release v3](https://github.com/YangRQ-2006/winbridge-store/releases/tag/v3) |
 | **v2** | **运行时单组件包（按需）**：13 个独立 `.tzst` —— 容器模板、PulseAudio、DXVK 2.4.1、D8VK 1.0、VKD3D 2.14.1、Direct3D/DirectMusic/DirectPlay/DirectShow、VC++ 2005/2010、WMDecoder、XAudio | 旧版保留，不删除 | [Release v2](https://github.com/YangRQ-2006/winbridge-store/releases/tag/v2) |
 | **v1** | **Windows 应用安装包 + 旧版合集**：13 款应用（7-Zip、Firefox、VLC、LibreOffice、Notepad++、Paint.NET 等）+ 旧版 `winlator_assets.zip` | 历史保留，不删除 | [Release v1](https://github.com/YangRQ-2006/winbridge-store/releases/tag/v1) |
-| **v4** | **浏览器扩展（在线商店）**：uBlock Origin、AdGuard、沉浸式翻译、Vue/React DevTools、Privacy Badger、Notion Web Clipper 等清单，扩展经 Chrome 应用商店在线获取，无 `.crx` 附件 | 清单索引 | [Release v4](https://github.com/YangRQ-2006/winbridge-store/releases/tag/v4) |
+| **v4** | **浏览器扩展（清单 + 安装包）**：uBlock Origin、AdGuard、沉浸式翻译、Vue/React DevTools、Privacy Badger、HTTPS Everywhere、Todoist 等扩展的 zip 安装包随仓库 `extensions/packages/` 托管，经 Edge 商店 / 官方发布渠道获取 | 清单 + zip 包 | [Release v4](https://github.com/YangRQ-2006/winbridge-store/releases/tag/v4) |
+| **v5** | **办公软件安装包**：SoftMaker FreeOffice 2024、WPS Office 等 Wine 友好办公软件的官方安装包 | 当前维护 | [Release v5](https://github.com/YangRQ-2006/winbridge-store/releases/tag/v5) |
 
 > 说明：`/releases/latest` 可能指向无附件的 v4；下载整合包请直接使用上面的 **v3** 链接。
 
@@ -37,7 +38,8 @@ winbridge-store/
 │   ├── extensions-developer.json
 │   ├── extensions-privacy.json
 │   ├── extensions-productivity.json
-│   └── extensions-translate.json
+│   ├── extensions-translate.json
+│   └── packages/            # 扩展 zip 安装包（清单 file 字段直链）
 ├── icons/                   # 图标资源
 │   ├── apps/                # 应用图标
 │   ├── assets/              # Wine 组件图标
@@ -76,13 +78,15 @@ Wine 组件用于在 Android 设备上运行 Windows 程序：
 
 ### 浏览器扩展
 
-为 WinBridge 内置浏览器提供的扩展（通过 Chrome 应用商店在线安装）：
+为 WinBridge 内置浏览器提供的扩展（清单 + 仓库内 zip 安装包）：
 
 - **广告拦截** — uBlock Origin、AdGuard
-- **翻译工具** — 沉浸式翻译、Google 翻译
-- **开发者工具** — Vue.js devtools、React Developer Tools
+- **翻译工具** — 沉浸式翻译（Google 翻译暂无官方 Edge 包，暂未提供下载）
+- **开发者工具** — Vue.js devtools、React Developer Tools、JSON Formatter
 - **隐私保护** — Privacy Badger、HTTPS Everywhere
-- **效率工具** — Notion Web Clipper、Todoist
+- **效率工具** — Todoist（Notion Web Clipper 暂无官方 Edge 包，暂未提供下载）
+
+扩展清单位于 `extensions/extensions-*.json`，安装包位于 `extensions/packages/<id>.zip`，条目中带有 `size` 与 `sha256` 校验值。
 
 ## 许可证
 

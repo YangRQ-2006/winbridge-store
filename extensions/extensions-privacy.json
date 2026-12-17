@@ -1,16 +1,16 @@
 {
-  "version": "1.0",
-  "updated": "2025-01-15",
+  "version": "1.1",
+  "updated": "2026-12-17",
   "extensions": [
     {
       "id": "privacy-badger",
       "name": "Privacy Badger",
-      "version": "2024.1",
+      "version": "2026.9.15",
       "description": "自动学习并阻止隐形跟踪器",
       "icon": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/extensions/privacy-badger.png",
-      "file": "",
-      "size": 2097152,
-      "sha256": "",
+      "file": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/extensions/packages/privacy-badger.zip",
+      "size": 3314089,
+      "sha256": "ff44d38ac424657c9f85e6baf2611b1467caba2a72c1b5f419c5a97c2d5efae4",
       "permissions": [
         "webRequest",
         "storage",
@@ -22,17 +22,19 @@
       "developer": "EFF",
       "website": "https://privacybadger.org",
       "chromeWebStoreId": "pkehgijcoledhbghkfmffllcighjmdmj",
-      "downloadSource": "chromeWebStore"
+      "downloadSource": "winbridgeStore",
+      "nameEn": "Privacy Badger",
+      "descriptionEn": "Automatically learns and blocks invisible trackers"
     },
     {
       "id": "https-everywhere",
       "name": "HTTPS Everywhere",
-      "version": "2024.1",
+      "version": "2022.5.24",
       "description": "自动将 HTTP 连接升级为 HTTPS",
-      "icon": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/https.png",
-      "file": "",
-      "size": 1048576,
-      "sha256": "",
+      "icon": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/extensions/https-everywhere.png",
+      "file": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/extensions/packages/https-everywhere.zip",
+      "size": 1756189,
+      "sha256": "9cac6e755758ff30787c1a8a064883230ca2f0012744ce7d2f9339a379dc23df",
       "permissions": [
         "webRequest",
         "storage"
@@ -43,7 +45,9 @@
       "developer": "EFF",
       "website": "https://www.eff.org/https-everywhere",
       "chromeWebStoreId": "majdoghpnnjihfnaopjkbihlanbjpaah",
-      "downloadSource": "chromeWebStore"
+      "downloadSource": "winbridgeStore",
+      "nameEn": "HTTPS Everywhere",
+      "descriptionEn": "Automatically upgrades HTTP connections to HTTPS"
     }
   ]
 }

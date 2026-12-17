@@ -1,16 +1,16 @@
 {
-  "version": "1.0",
-  "updated": "2025-01-15",
+  "version": "1.1",
+  "updated": "2026-12-17",
   "extensions": [
     {
       "id": "ublock-origin",
       "name": "uBlock Origin",
-      "version": "1.50",
+      "version": "2026.1127.77.4",
       "description": "高效的广告拦截器，轻量且强大",
       "icon": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/extensions/ublock.png",
-      "file": "",
-      "size": 3145728,
-      "sha256": "",
+      "file": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/extensions/packages/ublock-origin.zip",
+      "size": 6154746,
+      "sha256": "95e0f055966e1ade8c5a8f730cbc30888028645e999d4820644cdbde273bb409",
       "permissions": [
         "webRequest",
         "storage",
@@ -22,17 +22,19 @@
       "developer": "Raymond Hill",
       "website": "https://github.com/gorhill/uBlock",
       "chromeWebStoreId": "cjpalhdlnbpafiamejdnhcphjbkeiagm",
-      "downloadSource": "chromeWebStore"
+      "downloadSource": "winbridgeStore",
+      "nameEn": "uBlock Origin",
+      "descriptionEn": "Efficient, lightweight and powerful ad blocker"
     },
     {
       "id": "adguard",
       "name": "AdGuard 广告拦截器",
-      "version": "4.2",
+      "version": "5.6.3.13",
       "description": "广告、跟踪器和恶意软件拦截",
       "icon": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/icons/extensions/adguard.png",
-      "file": "",
-      "size": 4194304,
-      "sha256": "",
+      "file": "https://raw.githubusercontent.com/YangRQ-2006/winbridge-store/main/extensions/packages/adguard.zip",
+      "size": 32509042,
+      "sha256": "5edd86edf0dff88eab0f4fd7da87079f6f17a1a2abc1307946b3f484ec770938",
       "permissions": [
         "webRequest",
         "storage",
@@ -44,7 +46,9 @@
       "developer": "AdGuard Software",
       "website": "https://adguard.com",
       "chromeWebStoreId": "bgnkhhnnamicmhdgnmahdkjaifbfldlo",
-      "downloadSource": "chromeWebStore"
+      "downloadSource": "winbridgeStore",
+      "nameEn": "AdGuard Ad Blocker",
+      "descriptionEn": "Blocks ads, trackers and malware"
     }
   ]
 }

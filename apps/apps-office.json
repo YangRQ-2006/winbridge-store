@@ -329,5 +329,81 @@
     "winlatorNotes": "完美运行，启动速度快，资源占用低。支持多种文档格式。推荐作为默认 PDF 阅读器。",
     "downloadUrl": "https://www.sumatrapdfreader.org/dl/rel/3.5.2/SumatraPDF-3.5.2-64-install.exe",
     "officialSite": "https://www.sumatrapdfreader.org"
+  },
+  {
+    "appId": 810021,
+    "name": "SoftMaker FreeOffice 2024",
+    "nameEn": "SoftMaker FreeOffice 2024",
+    "appType": "curated",
+    "packageName": "softmaker-freeoffice",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/YangRQ-2006/WinBridge-store@main/icons/apps/softmaker-freeoffice.png",
+    "screenshots": [],
+    "shortDescription": "来自德国的轻量级免费办公套件，包含 TextMaker（文字）、PlanMaker（表格）、Presentations（演示），原生 Win32 编写，对 Wine 友好。",
+    "shortDescriptionEn": "Lightweight free office suite from Germany with TextMaker, PlanMaker and Presentations. Native Win32 apps that run well under Wine.",
+    "detailedDescription": "SoftMaker FreeOffice 2024 是一套完全免费的办公软件，包含 TextMaker（文字处理）、PlanMaker（电子表格）和 Presentations（演示文稿）三大组件，可读写 DOCX、XLSX、PPTX 等 Microsoft Office 格式并导出 PDF。与基于 Java 或 Electron 的办公套件不同，它完全使用原生 C++/Win32 编写，安装包仅约 114 MB，启动快、内存占用低，在 Wine 环境中通常无需额外运行库即可安装运行，适合在 WinBridge 中处理日常文档。",
+    "detailedDescriptionEn": "SoftMaker FreeOffice 2024 is a completely free office suite featuring TextMaker (word processing), PlanMaker (spreadsheets) and Presentations (presentations). It opens and saves DOCX, XLSX and PPTX files and exports PDF. Written entirely in native C++/Win32, its installer is only about 114 MB and it starts fast with low memory usage, making it a good fit for running daily documents under Wine in WinBridge.",
+    "genres": [
+      "生产力",
+      "办公软件",
+      "文字处理"
+    ],
+    "genresEn": [
+      "Productivity",
+      "Office",
+      "Word Processing"
+    ],
+    "isFree": true,
+    "price": null,
+    "priceEn": null,
+    "developers": "SoftMaker Software GmbH",
+    "publishers": "SoftMaker Software GmbH",
+    "publishersEn": "SoftMaker Software GmbH",
+    "releaseDate": "2024-10-01",
+    "protonTier": "gold",
+    "totalReports": 0,
+    "downloadSize": 119070720,
+    "winlatorNotes": "MSI 安装包可在 Wine 中直接安装。原生 Win32 程序启动快、占用低；若界面中文显示为方块，请在容器中安装中文字体（或导入中文字体包）。首次启动时如提示文件关联或默认程序选择可跳过。",
+    "winlatorNotesEn": "The MSI installer can be installed directly under Wine. As native Win32 apps, components start quickly and use little memory. If Chinese text renders as boxes, install CJK fonts into the container (or import a Chinese font pack). You can skip file-association prompts on first launch.",
+    "downloadUrl": "https://github.com/YangRQ-2006/winbridge-store/releases/download/v5/SoftMaker-FreeOffice-2024.msi",
+    "officialSite": "https://www.freeoffice.com",
+    "sha256": "1eb97208f9d51fbc57d5581b961d38983558c488c1e9b33afe6e78c11b4b181f"
+  },
+  {
+    "appId": 810022,
+    "name": "WPS Office",
+    "nameEn": "WPS Office",
+    "appType": "curated",
+    "packageName": "wps-office",
+    "iconUrl": "https://cdn.jsdelivr.net/gh/YangRQ-2006/WinBridge-store@main/icons/apps/wps-office.png",
+    "screenshots": [],
+    "shortDescription": "金山 WPS Office 桌面版，兼容 Word / Excel / PowerPoint，中文排版与 PDF 功能齐全，个人用户免费使用。",
+    "shortDescriptionEn": "Kingsoft WPS Office for Windows, compatible with Word, Excel and PowerPoint, with strong Chinese typography and built-in PDF tools. Free for personal use.",
+    "detailedDescription": "WPS Office 是金山办公推出的桌面办公套件，包含文字（Writer）、表格（Spreadsheets）、演示（Presentation）以及 PDF 阅读与编辑工具，界面和快捷键与 Microsoft Office 高度接近，可打开和保存 DOCX、XLSX、PPTX 等格式。它对中文排版、公文格式和中文模板支持出色，个人用户可免费使用基础功能。安装包体积较大（约 298 MB），在 Wine 中基础编辑、保存和导出 PDF 可用，但账号登录、云同步与云字体通常不可用，建议离线使用并关闭自动更新。",
+    "detailedDescriptionEn": "WPS Office from Kingsoft includes Writer, Spreadsheets, Presentation and PDF tools, with a UI and shortcuts familiar to Microsoft Office users. It opens and saves DOCX, XLSX and PPTX files and handles Chinese typography, templates and official document formatting well. The basic version is free for personal use. The installer is large (about 298 MB); under Wine basic editing, saving and PDF export work, while account sign-in, cloud sync and cloud fonts usually do not, so using it offline with auto-update disabled is recommended.",
+    "genres": [
+      "生产力",
+      "办公软件",
+      "文字处理"
+    ],
+    "genresEn": [
+      "Productivity",
+      "Office",
+      "Word Processing"
+    ],
+    "isFree": true,
+    "price": null,
+    "priceEn": null,
+    "developers": "Kingsoft Office",
+    "publishers": "Zhuhai Kingsoft Office Software Co., Ltd.",
+    "publishersEn": "Kingsoft Office Software",
+    "releaseDate": "2024-01-01",
+    "protonTier": "silver",
+    "totalReports": 0,
+    "downloadSize": 312650568,
+    "winlatorNotes": "安装包体积较大，安装耗时较长。基础文档编辑、保存与导出 PDF 可用；账号登录、云文档同步与云字体在 Wine 下通常不可用，建议选择离线模式并关闭自动更新。如遇界面中文乱码请安装中文字体。",
+    "winlatorNotesEn": "Large installer and slow installation. Basic editing, saving and PDF export work; account sign-in, cloud sync and cloud fonts usually do not work under Wine, so choose offline mode and disable auto-update. Install CJK fonts if Chinese text shows as garbled boxes.",
+    "downloadUrl": "https://github.com/YangRQ-2006/winbridge-store/releases/download/v5/WPS_Setup_X64_23122.exe",
+    "officialSite": "https://www.wps.cn",
+    "sha256": "97504eacdf7ca4736bae46e54ed7b1e7dc1c30aad6ed4a39826882a63f517b7f"
   }
 ]
